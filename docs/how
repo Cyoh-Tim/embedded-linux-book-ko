@@ -1,0 +1,5 @@
+내 PC에서 읽기만 할 때
+cd ~/Downloads/webbook_vitepress_소스
+npm install
+npm run docs:dev      # → http://localhost:5173/embedded-linux-book-ko/
+Node가 이미 설치되어 있어서(v24) 바로 됩니다. 처음 실행할 때는 검색 인덱스를 만드느라 1분쯤 걸립니다.

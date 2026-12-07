@@ -1,0 +1,28 @@
+/* 실측 로그 등 접이식 박스(::: details, <details>)를 조금 더 눈에 띄게 */
+.vp-doc details {
+  margin: 1rem 0;
+  padding: 0.1rem 1rem;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 8px;
+  background: var(--vp-c-bg-soft);
+}
+.vp-doc details summary {
+  cursor: pointer;
+  font-weight: 600;
+  padding: 0.6rem 0;
+  color: var(--vp-c-text-2);
+}
+.vp-doc details[open] summary {
+  border-bottom: 1px solid var(--vp-c-divider);
+  margin-bottom: 0.6rem;
+}
+
+/* 코드 그룹(탭)을 조금 더 명확하게 */
+.vp-doc .vp-code-group .tabs {
+  border-radius: 8px 8px 0 0;
+}
+
+/* 본문 최대 폭을 살짝 넓혀 표가 잘 안 잘리게 */
+.VPDoc .content-container {
+  max-width: 760px;
+}
